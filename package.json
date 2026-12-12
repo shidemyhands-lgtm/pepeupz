@@ -1,0 +1,15 @@
+{
+  "name": "pepeupz-server",
+  "version": "1.0.0",
+  "description": "Сервер раздачи PepeUpz и комнат для Battle",
+  "main": "server.js",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
